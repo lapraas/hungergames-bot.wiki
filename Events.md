@@ -1,5 +1,5 @@
 # The basis of the game is the Event.
-Events are created using YAML, which operates with key/value pairs like a dictionary. All Events have a unique name, a chance value, a set of character requirements, a text result, and an optional set of character results. Each event uses placeholder names (OKA shorthands) to reference a Character or Item which has been matched to them.
+All Events have a unique name, a chance value, a set of character requirements, a text result, and an optional set of character results. Each event uses placeholder names (OKA shorthands) to reference a Character or Item which has been matched to them.
 The game uses events per round. It takes a Character, who will be referred to as the Main Character, and tests them against the requirements for each loaded Event, collecting a list of Events which have the potential to trigger. When all Events have been checked, one is selected from the pool of all possible Events, and that one gets triggered and performs its results on the Main Character (and potentially other characters).
 
 At its most basic, an event looks like this:
