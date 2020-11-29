@@ -7,13 +7,11 @@ At its most basic, an event looks like this:
 ```yaml
 # event name
 hello world:
-  # chance
   chance: common
-  # checks
   checks:
     #empty requirement here
     main:
-  # text requirement (| makes multiline strings possible in YAML)
+  # text result (| makes multiline strings possible in YAML)
   text: | # replacements, using @ and a shorthand
     @main says "Hello world!" to a supposedly invisible camera. Thanks for the help, @main!
 ```
