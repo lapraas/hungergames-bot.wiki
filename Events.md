@@ -1,4 +1,4 @@
-# The basis of the game is the Event.
+# The basis of the game is an Event.
 Events are created using YAML, which operates with key/value entries like a dictionary. All Events have a unique [name](#Event-name), a [chance](#Chance) value, a set of Character [Requirements](#Requirements), a [text](#Text) result, and an optional set of per-Character [Results](#Results). Each event uses placeholder names (OKA shorthands) to reference a Character or Item which has been matched to them.
 
 For each Character, the game will go through each of its Events and perform the Event's [Requirements](#Requirements) first on that Character, then on other Characters if necessary. It collects each Event whose [Requirements](#Requirements) have been met, then selects one at random (based on [chance](#Chance)) to perform, and each of that Event's [Results](#Results) are done to the Characters which it has matched. The performed Event also gives a [flavor text](#Text).
