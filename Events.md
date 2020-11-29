@@ -38,7 +38,7 @@ The higher an Event's Chance, the more likely it is to trigger if it's matched. 
 # Requirements
 An Event's Requirements are a series of entries under the `req` key.
 
-Each entry into the Requirements part of the Event will match a new Character. An entry key must be alphanumeric (including underscores) and can later reference the matched Character when the Event triggers (in [text](#Text) or [Results](#Results)).
+Each entry into the Requirements part of the Event will match a new Character. An entry key must be alphanumeric (including underscores) and can later reference the matched Character when the Event triggers (in [text](#Text) or [Results](#Results)). It should be noted that keys starting with numbers will be parsed as numbers by YAML, so it's necessary to surround the key in text if it is to be used correctly.
 
 The value for each entry is a comma-separated list of [Checks](#Checks). These [Checks](#Checks) tell the Event whether or not a given Character can be matched.
 
